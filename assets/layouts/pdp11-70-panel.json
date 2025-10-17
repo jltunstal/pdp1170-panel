@@ -1,0 +1,27 @@
+{
+  "name": "PDP-11/70 Front Panel (approx)",
+  "version": 1,
+  "sections": [
+    {
+      "id": "address",
+      "type": "lamps",
+      "count": 22,
+      "row": 0,
+      "spacing": 1.0
+    },
+    {
+      "id": "data",
+      "type": "lamps",
+      "count": 16,
+      "row": 1,
+      "spacing": 1.0
+    },
+    {
+      "id": "data_switches",
+      "type": "switches",
+      "count": 16,
+      "row": 2,
+      "spacing": 1.0
+    }
+  ]
+}

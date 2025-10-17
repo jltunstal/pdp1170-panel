@@ -1,0 +1,6 @@
+[build]
+target-dir = "target"
+
+[env]
+# Force X11 backend for winit
+WINIT_UNIX_BACKEND = "x11"
